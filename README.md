@@ -20,12 +20,13 @@ Swift Letter is in development. Expect changes between releases.
 
 ## Download
 
-No build has been published here yet. Each build will be listed on the [Releases page](https://github.com/liberators-ai/swift-letter-releases/releases), with the newest one marked **Latest**.
+Each build is listed on the [Releases page](https://github.com/liberators-ai/swift-letter-releases/releases). The newest one is marked **Latest**.
 
-Each release has two files:
+Each release has three files:
 
-- `Swift Letter <version>.dmg`, a disk image to install from.
-- `SwiftLetter-<version>.zip`, the archive that the app's update check downloads. It holds the same app.
+- `SwiftLetter-<version>.dmg`, a disk image to install from.
+- `SwiftLetter-<version>.zip`, the archive that the app downloads when it updates itself. It holds the same app.
+- `THIRD_PARTY_NOTICES`, the licences of the code Swift Letter is built with.
 
 You need a Mac with Apple silicon (M1 or later) and macOS 15 or later.
 
@@ -42,10 +43,10 @@ To add a mail account, click **Add Account…** in the window and follow the ste
 
 Every build is signed with the Developer ID of AI LABS PC, team `V2897X8NBL`, and notarized by Apple. To check a file yourself, run these commands in Terminal.
 
-1. Compare the file's SHA-256 with the `sha256:` line in the release notes:
+1. Compare the file's SHA-256 with the line for that file in the release notes:
 
 	```sh
-	shasum -a 256 SwiftLetter-<version>.zip
+	shasum -a 256 SwiftLetter-<version>.dmg
 	```
 
 2. After you install the app, check who signed it. The output must include `TeamIdentifier=V2897X8NBL`:
@@ -60,28 +61,27 @@ Every build is signed with the Developer ID of AI LABS PC, team `V2897X8NBL`, an
 	spctl -a -t exec -vv "/Applications/Swift Letter.app"
 	```
 
-## How Swift Letter finds updates
+## How Swift Letter updates itself
 
-The update check reads this repository's release list from `api.github.com`. It sends no account, no token and nothing about your mail. GitHub sees the request and the address it comes from, as it does for any web page.
+Swift Letter updates itself with [Sparkle](https://sparkle-project.org). At launch and then every hour, it reads [`appcast.xml`](appcast.xml) in this repository, which lists each build with its version and the address of its zip. The request sends no account, no token and nothing about your mail. GitHub sees the request and the address it comes from, as it does for any web page.
 
-To update, Swift Letter downloads the newer version's `SwiftLetter-<version>.zip` and checks two things first:
+When a newer build is listed, Swift Letter downloads its zip in the background. Before it installs anything, Sparkle checks two signatures:
 
-- The file's SHA-256 matches the `sha256:` line in the release notes.
-- The app inside is signed by team `V2897X8NBL` and meets the same code requirement as the copy you run.
+- The zip's EdDSA signature in `appcast.xml` must match the public key built into the app. Only the holder of the private key, Liberators AI, can make that signature.
+- The app inside the zip must have a valid Apple code signature. Every build here is signed by team `V2897X8NBL`.
 
-If either check fails, Swift Letter deletes the file and installs nothing.
+If either check fails, nothing is installed. If both pass, the new version is installed when you quit Swift Letter, and it runs the next time you open the app. Swift Letter runs in the macOS App Sandbox, so the install is done by Sparkle's installer service, not by the app itself.
 
-The switch for the update check is in Settings, **General**, **Updates**.
+Two switches in Settings, **General**, **Updates** turn off the hourly check or the automatic install. **Check Now** checks at once, and so does **Check for Updates…** in the **Swift Letter** menu.
 
 ## Release format
 
-The update check reads a release only when all of these hold:
+Each release follows these rules:
 
-- The release is published, not a draft and not a pre-release.
-- The tag is a version number such as `v0.3.11`. A tag with a suffix, such as `v0.3.11-beta`, is ignored.
-- The version is higher than the version of the app that asks. Builds with the same version number count as the same version.
-- The release has an asset named `SwiftLetter-<version>.zip`, which holds exactly one `.app` at its top level.
-- The release notes have a line `sha256: <64 hex digits>` for that zip.
+- The tag is `v` and the version, such as `v0.3.11`. The version is `0.3.<build>`, and the build number grows by one with every release.
+- The release has the assets `SwiftLetter-<version>.zip` and `SwiftLetter-<version>.dmg`. The zip holds exactly one `Swift Letter.app` at its top level. The app is signed by team `V2897X8NBL`, notarized and stapled.
+- The release notes end with the SHA-256 of the disk image and a line `sha256: <64 hex digits> SwiftLetter-<version>.zip`.
+- `appcast.xml` gets one new item for the build, with `sparkle:version` set to the build number and the zip's length and EdDSA signature. Sparkle compares that build number with the app's own.
 
 ## Licence
 
