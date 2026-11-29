@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+  <channel>
+    <title>Swift Letter</title>
+    <link>https://github.com/liberators-ai/swift-letter-releases</link>
+    <description>Updates of Swift Letter for the Mac</description>
+    <language>en</language>
+    <item>
+      <title>Swift Letter 0.3.11</title>
+      <pubDate>Sun, 29 Nov 2026 19:19:56 +0200</pubDate>
+      <sparkle:version>11</sparkle:version>
+      <sparkle:shortVersionString>0.3.11</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Swift Letter 0.3.11 (build 11) for Mac. The iPhone app is build 11 on TestFlight.</p><p>Install: open the DMG and drag Swift Letter onto Applications. From this build on, Swift Letter updates itself on the Mac.</p><p>Requires a Mac with Apple silicon (M1 or later) and macOS 15 or later.</p><p>Signed with the Developer ID of AI LABS PC (V2897X8NBL). The app and the DMG are notarized by Apple, with the ticket stapled to both.</p><p>New in build 11:</p><ul><li>On the Mac, Swift Letter now updates itself. It checks for a new version every hour, downloads it in the background and installs it when you quit. Settings &gt; General &gt; Updates has the switches and Check Now, and Swift Letter &gt; Check for Updates… checks at once.</li><li>Changes on the server are now on by default. Read, flags, moves, Archive and Delete made in Swift Letter reach Google, Microsoft and your other mail servers. Delete still moves a message to Trash. Changes made while they were off wait in Settings &gt; Accounts until you choose Apply Them or Discard Them.</li><li>A message you send leaves one copy in the server&#x27;s Sent mailbox, also on servers that file it themselves.</li><li>On the Mac, Swift Letter now opens at login once you have an account, so new-mail notifications arrive. If you turn Open at login off in Settings, it stays off.</li><li>On the iPhone, Swift Letter asks once to send notifications, as soon as you have an account. Settings &gt; New mail shows whether they are on.</li><li>On the iPhone, Finish setup and Add Account now say which step they are on. When a step takes longer than 15 seconds, they name the server they still wait for and offer Try Again.</li><li>On the iPhone, every account that is on has its row in Mailboxes, also before its first sync.</li></ul><p>SHA-256 of SwiftLetter-0.3.11.dmg: b66cd15ce3b9fff9b98a73da806ff5b81412dedf57c069776cf1a95dc5d0c54c</p><p>sha256: b2fbc31b1d150706de10015f1dc2e8392f632400bbe628470010dd19f46a2c68 SwiftLetter-0.3.11.zip</p>]]></description>
+      <enclosure url="https://github.com/liberators-ai/swift-letter-releases/releases/download/v0.3.11/SwiftLetter-0.3.11.zip" length="26734047" type="application/octet-stream" sparkle:edSignature="qtRlW74Cws7zDtstdvD09xO+M8MHYu3oKWosUh+3dsXI3H1dFMeoCaS68kZ14/BxMXkvIGlGSEe1+LRC37fSCg=="/>
+    </item>
+  </channel>
+</rss>
