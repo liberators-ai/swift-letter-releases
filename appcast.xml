@@ -6,6 +6,15 @@
     <description>Updates of Swift Letter for the Mac</description>
     <language>en</language>
     <item>
+      <title>Swift Letter 0.3.12</title>
+      <pubDate>Mon, 30 Nov 2026 00:43:35 +0200</pubDate>
+      <sparkle:version>12</sparkle:version>
+      <sparkle:shortVersionString>0.3.12</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Swift Letter 0.3.12 (build 12) for Mac. The iPhone app is build 12 on TestFlight.</p><p>Install: open the DMG and drag Swift Letter onto Applications. Swift Letter 0.3.11 updates itself to this version on the Mac.</p><p>Requires a Mac with Apple silicon (M1 or later) and macOS 15 or later.</p><p>Signed with the Developer ID of AI LABS PC (V2897X8NBL). The app and the DMG are notarized by Apple, with the ticket stapled to both.</p><p>New in build 12:</p><ul><li>On the iPhone, the message list scrolls smoothly in large mailboxes, down to the oldest message and back up, without stalls or jumps.</li><li>On the iPhone, new mail, a flag or a downloaded message no longer redraws the whole list, and the row you are reading stays in place.</li><li>The Mac app has no other changes in this build.</li></ul><p>SHA-256 of SwiftLetter-0.3.12.dmg: 51fa85cda07bc080adab0056ce80fe4684a46b44bf2cea072ab18b2120c495d1</p><p>sha256: 51bda728b997ebee250e407182ef0a5aaf3773529227802a70cd6b400f334986 SwiftLetter-0.3.12.zip</p>]]></description>
+      <enclosure url="https://github.com/liberators-ai/swift-letter-releases/releases/download/v0.3.12/SwiftLetter-0.3.12.zip" length="26734879" type="application/octet-stream" sparkle:edSignature="vpo6Ag3Ad4mhcpl3CWoJqLjSQGrtKWukJU3fBn5hGAVQFW0R5OZM1tT+FxyWtSwB1n9o/6DBuVKa5rmotpQ4BQ=="/>
+    </item>
+    <item>
       <title>Swift Letter 0.3.11</title>
       <pubDate>Sun, 29 Nov 2026 19:19:56 +0200</pubDate>
       <sparkle:version>11</sparkle:version>
