@@ -6,6 +6,15 @@
     <description>Updates of Swift Letter for the Mac</description>
     <language>en</language>
     <item>
+      <title>Swift Letter 0.3.14</title>
+      <pubDate>Mon, 30 Nov 2026 18:30:06 +0200</pubDate>
+      <sparkle:version>14</sparkle:version>
+      <sparkle:shortVersionString>0.3.14</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Swift Letter 0.3.14 (build 14) for Mac. The iPhone app stays 0.3.13 (build 13) on TestFlight.</p><p>Install: open the DMG and drag Swift Letter onto Applications. Swift Letter 0.3.11 and later update themselves to this version on the Mac.</p><p>Requires a Mac with Apple silicon (M1 or later) and macOS 15 or later.</p><p>Signed with the Developer ID of AI LABS PC (V2897X8NBL). The app and the DMG are notarized by Apple, with the ticket stapled to both.</p><p>If a Mac has the iPhone version of Swift Letter (installed through TestFlight), delete it from Applications first, then install this DMG. Both use the same app identifier, so macOS opens the iPhone version instead. TestFlight no longer offers the iPhone app on Macs.</p><p>New in build 14:</p><ul><li>On the Mac, the welcome steps now fill the Swift Letter window instead of a small window of their own, and Close or Escape brings your mail back.</li><li>Everyone sees them once, including people who already have an account. With an account there are two short steps: iCloud sync, and AI if you want it. Help &gt; Welcome to Swift Letter opens them again.</li><li>On the Mac, the assistant&#x27;s account line is now a menu of every account. It marks the accounts with AI off and follows the mailbox you are reading.</li><li>When the assistant cannot answer because of an account&#x27;s AI setting, it says which account and why, and Open AI Settings takes you there.</li><li>The iPhone app has no changes in this build.</li></ul><p>SHA-256 of SwiftLetter-0.3.14.dmg: fa22bea0680deebd1ba818d43fe8a04b93b4b4f0aa952bf2390b35d7a26d4eb7</p><p>sha256: 3bd18f8cf7f39e732113a6b51b635065ef87ded67169a294bb3fd5176258b705 SwiftLetter-0.3.14.zip</p>]]></description>
+      <enclosure url="https://github.com/liberators-ai/swift-letter-releases/releases/download/v0.3.14/SwiftLetter-0.3.14.zip" length="26787770" type="application/octet-stream" sparkle:edSignature="tgwZ+XdlmvsoScBIf7LifR+4R7ySut7jI++QU6pd4KRnYoNoSjNUPdEPQEqMEUFZ+3bHxn4y6bBftfzlpMqcAQ=="/>
+    </item>
+    <item>
       <title>Swift Letter 0.3.13</title>
       <pubDate>Mon, 30 Nov 2026 15:03:45 +0200</pubDate>
       <sparkle:version>13</sparkle:version>
