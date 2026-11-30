@@ -6,6 +6,15 @@
     <description>Updates of Swift Letter for the Mac</description>
     <language>en</language>
     <item>
+      <title>Swift Letter 0.3.13</title>
+      <pubDate>Mon, 30 Nov 2026 15:03:45 +0200</pubDate>
+      <sparkle:version>13</sparkle:version>
+      <sparkle:shortVersionString>0.3.13</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Swift Letter 0.3.13 (build 13) for Mac. The iPhone app is 0.3.13 (build 13) on TestFlight.</p><p>Install: open the DMG and drag Swift Letter onto Applications. Swift Letter 0.3.11 and later update themselves to this version on the Mac.</p><p>Requires a Mac with Apple silicon (M1 or later) and macOS 15 or later.</p><p>Signed with the Developer ID of AI LABS PC (V2897X8NBL). The app and the DMG are notarized by Apple, with the ticket stapled to both.</p><p>New in build 13:</p><ul><li>On the iPhone, while a message waits to send, its Undo Send bar no longer covers the last messages in the list or the Archive and Trash buttons.</li><li>On the iPhone, a message whose text has not arrived yet shows its sender and subject in the middle of the row, without an empty space under them.</li><li>On the iPhone, at the larger accessibility text sizes the rows are shorter, and the date no longer cuts off the sender&#x27;s name.</li><li>The iPhone app now carries the same version number as the Mac app.</li><li>The Mac app has no other changes in this build.</li></ul><p>SHA-256 of SwiftLetter-0.3.13.dmg: 63403b56f5ad839b2edc730cd9316329a40438b7f9c321f97073477bc586a326</p><p>sha256: 02199406e01837e59628e15c86a3938bfb4543fa41edcacf46c18fae93db70c2 SwiftLetter-0.3.13.zip</p>]]></description>
+      <enclosure url="https://github.com/liberators-ai/swift-letter-releases/releases/download/v0.3.13/SwiftLetter-0.3.13.zip" length="26735835" type="application/octet-stream" sparkle:edSignature="tDdFqDQ4kYwxgIeFa+Z/8prlGZeScueQ6muZnMX9SePLaCA0SXltfW/IPw0CMoH8yxlYncY3EodiSoxZyNyjDw=="/>
+    </item>
+    <item>
       <title>Swift Letter 0.3.12</title>
       <pubDate>Mon, 30 Nov 2026 00:43:35 +0200</pubDate>
       <sparkle:version>12</sparkle:version>
