@@ -6,6 +6,15 @@
     <description>Updates of Swift Letter for the Mac</description>
     <language>en</language>
     <item>
+      <title>Swift Letter 0.3.16</title>
+      <pubDate>Tue, 01 Dec 2026 09:33:49 +0200</pubDate>
+      <sparkle:version>16</sparkle:version>
+      <sparkle:shortVersionString>0.3.16</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Swift Letter 0.3.16 (build 16) for Mac. The iPhone app is 0.3.16 (build 16) on TestFlight.</p><p>Install: open the DMG and drag Swift Letter onto Applications. Swift Letter 0.3.11 and later update themselves to this version on the Mac.</p><p>Requires a Mac with Apple silicon (M1 or later) and macOS 15 or later.</p><p>Signed with the Developer ID of AI LABS PC (V2897X8NBL). The app and the DMG are notarized by Apple, with the ticket stapled to both.</p><p>If a Mac has the iPhone version of Swift Letter (installed through TestFlight), delete it from Applications first, then install this DMG. Both use the same app identifier, so macOS opens the iPhone version instead. TestFlight no longer offers the iPhone app on Macs.</p><p>New in build 16 on the Mac:</p><ul><li>When no conversation is open, the reader shows a home page: the date, a greeting, and a box to ask the assistant about your mail. With AI off on every account, the box searches your mail on this Mac instead.</li><li>Ready questions under the box come from your mail as it is now, such as Show the 7 unread or Go through the 2 flagged. They only ask or search, and a question with nothing to show is hidden.</li><li>Waiting on you lists the conversations that need your reply. Write to lists the people you write to often, and a click opens a new message to them. Nothing is sent.</li><li>The welcome steps use the new look.</li></ul><p>New in build 16 on the iPhone:</p><ul><li>In Mailboxes, tap Edit and drag your accounts into the order you want, or use Move Up and Move Down in an account&#x27;s menu. Every list of accounts on the iPhone follows that order. The order is kept on each device.</li></ul><p>SHA-256 of SwiftLetter-0.3.16.dmg: 58af66d9276093fcd25833ef8736333112cc55ea709d3c5a41f08c27e043c4f7</p><p>sha256: 33ad10434f4b38dc0678628fbcc4912f70fd7852457ce457d3d05acca4375d9b SwiftLetter-0.3.16.zip</p>]]></description>
+      <enclosure url="https://github.com/liberators-ai/swift-letter-releases/releases/download/v0.3.16/SwiftLetter-0.3.16.zip" length="27547266" type="application/octet-stream" sparkle:edSignature="87++98Z5Wji3sDZSOFsDs6FdXZrzMEd8dQCQ975qoemtrySW00Egcn4jr5MAN+uKIN4LT8vsmcYX/lWL2rUqDQ=="/>
+    </item>
+    <item>
       <title>Swift Letter 0.3.15</title>
       <pubDate>Tue, 01 Dec 2026 05:19:59 +0200</pubDate>
       <sparkle:version>15</sparkle:version>
