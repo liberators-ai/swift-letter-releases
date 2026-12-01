@@ -6,6 +6,15 @@
     <description>Updates of Swift Letter for the Mac</description>
     <language>en</language>
     <item>
+      <title>Swift Letter 0.3.17</title>
+      <pubDate>Tue, 01 Dec 2026 20:06:12 +0200</pubDate>
+      <sparkle:version>17</sparkle:version>
+      <sparkle:shortVersionString>0.3.17</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Swift Letter 0.3.17 (build 17) for Mac. The iPhone app stays 0.3.16 (build 16) on TestFlight.</p><p>Install: open the DMG and drag Swift Letter onto Applications. Swift Letter 0.3.11 and later update themselves to this version on the Mac.</p><p>Requires a Mac with Apple silicon (M1 or later) and macOS 15 or later.</p><p>Signed with the Developer ID of AI LABS PC (V2897X8NBL). The app and the DMG are notarized by Apple, with the ticket stapled to both.</p><p>If a Mac has the iPhone version of Swift Letter (installed through TestFlight), delete it from Applications first, then install this DMG. Both use the same app identifier, so macOS opens the iPhone version instead. TestFlight no longer offers the iPhone app on Macs.</p><p>New in build 17 on the Mac:</p><ul><li>The assistant answers in the home page, under the box where you ask. The steps, the answer and the conversations it used show there, and a click opens a conversation. The panel on the right is gone. Nothing is sent.</li><li>The ready questions for unread and flagged mail open the list with its own unread or flagged filter, and need no AI.</li><li>The sidebar has the same background as the list, and the button at the top of the window hides and shows it.</li><li>Drag an account in the sidebar to change the order of your accounts. Move Up and Move Down stay in its menu.</li><li>The tabs above the list are never cut. A count above 999 reads 999+, and tabs that do not fit scroll sideways. The home page writes times as the list does.</li><li>Settings has five tabs: General, Accounts, Appearance, AI and Privacy. Every setting is still there, in its own group.</li></ul><p>SHA-256 of SwiftLetter-0.3.17.dmg: 22b43c3f7538f4ca25a26732c4f323cc5b3d32db7aa0b3c7ebc0ee677229b1cc</p><p>sha256: 490bea1a303c62aaf6f271bacb6956d4f446e1bde90921c52d5a86e8828b99b7 SwiftLetter-0.3.17.zip</p>]]></description>
+      <enclosure url="https://github.com/liberators-ai/swift-letter-releases/releases/download/v0.3.17/SwiftLetter-0.3.17.zip" length="27633075" type="application/octet-stream" sparkle:edSignature="M5+kN70cEoVYwZRUZfbQLPN/FqZ+cyXY85ZpCrjlnNLb/44KHVWm9XdnVe0/nauZX6JCmvlnmC8OQfm+3v8oDg=="/>
+    </item>
+    <item>
       <title>Swift Letter 0.3.16</title>
       <pubDate>Tue, 01 Dec 2026 09:33:49 +0200</pubDate>
       <sparkle:version>16</sparkle:version>
