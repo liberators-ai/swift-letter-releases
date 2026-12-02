@@ -6,6 +6,15 @@
     <description>Updates of Swift Letter for the Mac</description>
     <language>en</language>
     <item>
+      <title>Swift Letter 0.3.18</title>
+      <pubDate>Wed, 02 Dec 2026 02:04:57 +0200</pubDate>
+      <sparkle:version>18</sparkle:version>
+      <sparkle:shortVersionString>0.3.18</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Swift Letter 0.3.18 (build 18) for Mac. The iPhone app is 0.3.17 (build 17) on TestFlight.</p><p>Install: open the DMG and drag Swift Letter onto Applications. Swift Letter 0.3.11 and later update themselves to this version on the Mac.</p><p>Requires a Mac with Apple silicon (M1 or later) and macOS 15 or later.</p><p>Signed with the Developer ID of AI LABS PC (V2897X8NBL). The app and the DMG are notarized by Apple, with the ticket stapled to both.</p><p>If a Mac has the iPhone version of Swift Letter (installed through TestFlight), delete it from Applications first, then install this DMG. Both use the same app identifier, so macOS opens the iPhone version instead. TestFlight no longer offers the iPhone app on Macs.</p><p>New in build 18 on the Mac:</p><ul><li>Dragging an account in the sidebar no longer closes the app. To change the order of your accounts, drag them under Order in the sidebar in Settings, Accounts, or use Move Up and Move Down in the account&#x27;s menu in the sidebar.</li><li>The Assistant button is back at the end of the toolbar, after Snooze. It opens the home page with the cursor in the question box, as Shift-Command-A does.</li><li>New mail drops from the notch at the top of the screen, with the sender, the subject and a Copy button for a code. The app asks macOS to keep it out of screen recordings, and while a screen is mirrored the usual notification shows instead. Turn off Show new mail at the notch in Settings, General to get the usual notification.</li><li>When a sender looks like someone you know, such as a supplier&#x27;s address with one letter changed, a warning shows above the message with Spam, Block and It&#x27;s fine. The list marks the message Lookalike.</li></ul><p>SHA-256 of SwiftLetter-0.3.18.dmg: 66bd3df8f5e3cf951b6c50bee6907f0ab48349aaf665f8d7ce5eb231ed5fdb15</p><p>sha256: ce3e213aab39626cb3e6bde511b1592e994d704695fba3dc8f6ca5b3bae42dd2 SwiftLetter-0.3.18.zip</p>]]></description>
+      <enclosure url="https://github.com/liberators-ai/swift-letter-releases/releases/download/v0.3.18/SwiftLetter-0.3.18.zip" length="27790848" type="application/octet-stream" sparkle:edSignature="Yd1lHxTikHhEeOixhoVgGwMI2pIuMP6Oa/xfKkPJNVOz7sqm3BYlV19p6uUxgRx+4+pMMbVpZbbT7EAKePmODw=="/>
+    </item>
+    <item>
       <title>Swift Letter 0.3.17</title>
       <pubDate>Tue, 01 Dec 2026 20:06:12 +0200</pubDate>
       <sparkle:version>17</sparkle:version>
