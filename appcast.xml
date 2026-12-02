@@ -6,6 +6,15 @@
     <description>Updates of Swift Letter for the Mac</description>
     <language>en</language>
     <item>
+      <title>Swift Letter 0.3.19</title>
+      <pubDate>Wed, 02 Dec 2026 04:45:04 +0200</pubDate>
+      <sparkle:version>19</sparkle:version>
+      <sparkle:shortVersionString>0.3.19</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Swift Letter 0.3.19 (build 19) for Mac. The iPhone app, with its new look, is 0.3.18 (build 18) on TestFlight.</p><p>Install: open the DMG and drag Swift Letter onto Applications. Swift Letter 0.3.11 and later update themselves to this version on the Mac.</p><p>Requires a Mac with Apple silicon (M1 or later) and macOS 15 or later.</p><p>Signed with the Developer ID of AI LABS PC (V2897X8NBL). The app and the DMG are notarized by Apple, with the ticket stapled to both.</p><p>If a Mac has the iPhone version of Swift Letter (installed through TestFlight), delete it from Applications first, then install this DMG. Both use the same app identifier, so macOS opens the iPhone version instead. TestFlight no longer offers the iPhone app on Macs.</p><p>New in build 19 on the Mac:</p><ul><li>Search Everywhere (Command-K) and the list&#x27;s search have a row, Search on the server too. A click asks each account&#x27;s server for older mail this Mac does not hold yet, in the Inbox and the archive but never Spam or Trash, and lists up to 100 results per account marked On the server. Opening one keeps it on this Mac. Nothing changes on the server, and no server is asked while you type.</li></ul><p>SHA-256 of SwiftLetter-0.3.19.dmg: 515e8150acca0e3ba3c7d10557925d4aea515c716e6bc5990f011f2606894b1c</p><p>sha256: 2302c4e135f9ef6118e2dfcc81294e9a8843148a947fc2746ca9f28ac1469106 SwiftLetter-0.3.19.zip</p>]]></description>
+      <enclosure url="https://github.com/liberators-ai/swift-letter-releases/releases/download/v0.3.19/SwiftLetter-0.3.19.zip" length="27939545" type="application/octet-stream" sparkle:edSignature="9f92xbZSRbEBrG+K7yIC+y0lZqq+/zZfbrEacRjqfO9nMYslR+LQXWWbNpUxH7iLPVeje0/dI25fjoZtavSxCQ=="/>
+    </item>
+    <item>
       <title>Swift Letter 0.3.18</title>
       <pubDate>Wed, 02 Dec 2026 02:04:57 +0200</pubDate>
       <sparkle:version>18</sparkle:version>
