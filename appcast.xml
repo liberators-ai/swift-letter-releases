@@ -6,6 +6,15 @@
     <description>Updates of Swift Letter for the Mac</description>
     <language>en</language>
     <item>
+      <title>Swift Letter 0.3.20</title>
+      <pubDate>Wed, 02 Dec 2026 09:36:27 +0200</pubDate>
+      <sparkle:version>20</sparkle:version>
+      <sparkle:shortVersionString>0.3.20</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Swift Letter 0.3.20 (build 20) for Mac. The iPhone app is 0.3.19 (build 19) on TestFlight.</p><p>Install: open the DMG and drag Swift Letter onto Applications. Swift Letter 0.3.11 and later update themselves to this version on the Mac.</p><p>Requires a Mac with Apple silicon (M1 or later) and macOS 15 or later.</p><p>Signed with the Developer ID of AI LABS PC (V2897X8NBL). The app and the DMG are notarized by Apple, with the ticket stapled to both.</p><p>If a Mac has the iPhone version of Swift Letter (installed through TestFlight), delete it from Applications first, then install this DMG. Both use the same app identifier, so macOS opens the iPhone version instead. TestFlight no longer offers the iPhone app on Macs.</p><p>New in build 20 on the Mac:</p><ul><li>When AI is off for an account, Open Settings under that line now opens Settings on AI.</li></ul><p>SHA-256 of SwiftLetter-0.3.20.dmg: 47e03aa8dfafe49c2f0ab8ea38db447c7304e3e55a2796f5702d52488d4fdf74</p><p>sha256: e52f852f3674600b6345133f9e01904cb472b6a592f90d056fe43884e5d1bfc0 SwiftLetter-0.3.20.zip</p>]]></description>
+      <enclosure url="https://github.com/liberators-ai/swift-letter-releases/releases/download/v0.3.20/SwiftLetter-0.3.20.zip" length="27949549" type="application/octet-stream" sparkle:edSignature="+Q8pOmkzQkSRLv8lKRHRAg+rIVxZ0+Ur49MosgQ8qRd1l7EJicGHMDfQzYe2z2+Di9rCM64L9fNfQqZB8Xn3DQ=="/>
+    </item>
+    <item>
       <title>Swift Letter 0.3.19</title>
       <pubDate>Wed, 02 Dec 2026 04:45:04 +0200</pubDate>
       <sparkle:version>19</sparkle:version>
