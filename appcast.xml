@@ -6,6 +6,15 @@
     <description>Updates of Swift Letter for the Mac</description>
     <language>en</language>
     <item>
+      <title>Swift Letter 0.3.21</title>
+      <pubDate>Thu, 03 Dec 2026 07:52:45 +0200</pubDate>
+      <sparkle:version>21</sparkle:version>
+      <sparkle:shortVersionString>0.3.21</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Swift Letter 0.3.21 (build 21) for Mac. The iPhone app is 0.3.19 (build 19) on TestFlight.</p><p>Install: open the DMG and drag Swift Letter onto Applications. Swift Letter 0.3.11 and later update themselves to this version on the Mac.</p><p>Requires a Mac with Apple silicon (M1 or later) and macOS 15 or later.</p><p>Signed with the Developer ID of AI LABS PC (V2897X8NBL). The app and the DMG are notarized by Apple, with the ticket stapled to both.</p><p>If a Mac has the iPhone version of Swift Letter (installed through TestFlight), delete it from Applications first, then install this DMG. Both use the same app identifier, so macOS opens the iPhone version instead. TestFlight no longer offers the iPhone app on Macs.</p><p>New in build 21 on the Mac:</p><ul><li>Drag an account&#x27;s header onto another account&#x27;s header in the sidebar to move the account there with its folders. Letting go anywhere else leaves the order as it was.</li><li>The sidebar panel now begins level with the list and has round corners at its top too.</li><li>A Google account shows its owner&#x27;s profile photo in the sidebar and in Settings, Accounts. An account signed in before this version shows the photo after Sign In Again there. Until then it keeps its initials.</li></ul><p>SHA-256 of SwiftLetter-0.3.21.dmg: d1c9edf403619bacbc1911d2deff02acc251db21ad7ea2cdc1b0f706d17085df</p><p>sha256: 6d8562d6a7bdfb8d1c7607352bc18481b1068fd9bf203c15b0c96b6a7663b48d SwiftLetter-0.3.21.zip</p>]]></description>
+      <enclosure url="https://github.com/liberators-ai/swift-letter-releases/releases/download/v0.3.21/SwiftLetter-0.3.21.zip" length="28026432" type="application/octet-stream" sparkle:edSignature="DCXKa5kCpoTlMmwAQZX/dOzalqY6FjVgpg5DOnP2MT8SFp2WgVtQS7HHdyi7e54B54hCUer578QdNsSU/HskCw=="/>
+    </item>
+    <item>
       <title>Swift Letter 0.3.20</title>
       <pubDate>Wed, 02 Dec 2026 09:36:27 +0200</pubDate>
       <sparkle:version>20</sparkle:version>
