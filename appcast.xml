@@ -6,6 +6,15 @@
     <description>Updates of Swift Letter for the Mac</description>
     <language>en</language>
     <item>
+      <title>Swift Letter 0.3.28</title>
+      <pubDate>Tue, 08 Dec 2026 02:18:11 +0200</pubDate>
+      <sparkle:version>28</sparkle:version>
+      <sparkle:shortVersionString>0.3.28</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Swift Letter 0.3.28 (build 28) for Mac. The iPhone app is 0.3.28 on TestFlight.</p><p>Install: open the DMG and drag Swift Letter onto Applications. Swift Letter 0.3.11 and later update themselves to this version on the Mac.</p><p>Requires a Mac with Apple silicon (M1 or later) and macOS 15 or later.</p><p>Signed with the Developer ID of AI LABS PC (V2897X8NBL). The app and the DMG are notarized by Apple, with the ticket stapled to both.</p><p>If a Mac has the iPhone version of Swift Letter (installed through TestFlight), delete it from Applications first, then install this DMG. Both use the same app identifier, so macOS opens the iPhone version instead. TestFlight no longer offers the iPhone app on Macs.</p><p>New on the Mac and the iPhone:</p><ul><li>When a message you write in one account from another account&#x27;s address cannot be saved in that account&#x27;s Sent folder, because the account was removed or its server refused the copy, Swift Letter no longer saves it in the Sent folder of the account you wrote it in. The copy stays only in the app.</li></ul><p>New on the Mac:</p><ul><li>Such a message stays in Settings, General, Outbox with a note that names the address and says whether its account was removed or its server refused the copy.</li><li>When Microsoft 365 has not allowed Swift Letter to send for an account, Swift Letter now names the place to sign in again as the Settings window shows it, Settings, Accounts.</li></ul><p>New on the iPhone:</p><ul><li>When a message is not sent, Swift Letter now says why in plain words, in the iPhone&#x27;s language, English or Greek, where it used to show a code name such as routeMissing.</li><li>When the address has no outgoing server, its sending is off or the outgoing server did not accept the sign-in, Swift Letter now names where to fix it on the iPhone: the address under Sending in Settings, Accounts, and its Check and Turn On Sending button.</li></ul><p>SHA-256 of SwiftLetter-0.3.28.dmg: 76e3de3a1ba2f2e3409d4d5f8365a2bbe0d4c7f99e91654f4266df0ad235e0ae</p><p>sha256: 2e298fb2fa43aa00c10727e1ad1ef5db74315ac58256dcc3901652aac4dab781 SwiftLetter-0.3.28.zip</p>]]></description>
+      <enclosure url="https://github.com/liberators-ai/swift-letter-releases/releases/download/v0.3.28/SwiftLetter-0.3.28.zip" length="29468775" type="application/octet-stream" sparkle:edSignature="r+RoIJLmFiftaNoCKHUIWdZMJHkRfMnZAJaYMyhiWOyLqCh8LBHcKPMOvpmoh1xN4Xc/m8yux4qIk6zZkruXAw=="/>
+    </item>
+    <item>
       <title>Swift Letter 0.3.27</title>
       <pubDate>Mon, 07 Dec 2026 23:34:40 +0200</pubDate>
       <sparkle:version>27</sparkle:version>
