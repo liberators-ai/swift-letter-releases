@@ -6,6 +6,15 @@
     <description>Updates of Swift Letter for the Mac</description>
     <language>en</language>
     <item>
+      <title>Swift Letter 0.3.33</title>
+      <pubDate>Sat, 19 Dec 2026 11:45:01 +0200</pubDate>
+      <sparkle:version>33</sparkle:version>
+      <sparkle:shortVersionString>0.3.33</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Swift Letter 0.3.33 (build 33) for Mac. The iPhone app stays at 0.3.32.</p><p>Install: open the DMG and drag Swift Letter onto Applications. Swift Letter 0.3.11 and later update themselves to this version on the Mac.</p><p>Requires a Mac with Apple silicon (M1 or later) and macOS 15 or later.</p><p>Signed with the Developer ID of AI LABS PC (V2897X8NBL). The app and the DMG are notarized by Apple, with the ticket stapled to both.</p><p>If a Mac has the iPhone version of Swift Letter (installed through TestFlight), delete it from Applications first, then install this DMG. Both use the same app identifier, so macOS opens the iPhone version instead. TestFlight no longer offers the iPhone app on Macs.</p><p>New on the Mac:</p><ul><li>In a conversation shown in bubbles, Reply and Reply All now open the reply box under the messages at once, instead of a window, and you can start typing right away.</li><li>A conversation that holds a draft now stays in bubbles. The draft stands in the reply box, or under the messages as a card with Continue Editing, which opens it in the box.</li><li>The reply box and the draft&#x27;s card now have a Discard button for the draft, which in the box asks first when you have changed something. The box also has Open in window, which moves the reply to its own window.</li></ul><p>SHA-256 of SwiftLetter-0.3.33.dmg: 01a1572193b5845da9b3fc645f60e5a5933fbd6a8eb25db7d6d547d545a4152e</p><p>sha256: 29da3f1ce630b4c2732a98c1f3a8827f32f6a0861b6440690d8387efa7f3c7e2 SwiftLetter-0.3.33.zip</p>]]></description>
+      <enclosure url="https://github.com/liberators-ai/swift-letter-releases/releases/download/v0.3.33/SwiftLetter-0.3.33.zip" length="29792199" type="application/octet-stream" sparkle:edSignature="ncmzdI02f5AJjD0Fmr/EUUJFz39D8Cj+2PRXQuRzSpvij5+GM2s0wjxp3p28Pgox9Bvi7r+Pym3sRjbKPGObDA=="/>
+    </item>
+    <item>
       <title>Swift Letter 0.3.32</title>
       <pubDate>Thu, 17 Dec 2026 01:58:17 +0200</pubDate>
       <sparkle:version>32</sparkle:version>
