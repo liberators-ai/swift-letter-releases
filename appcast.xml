@@ -6,6 +6,15 @@
     <description>Updates of Swift Letter for the Mac</description>
     <language>en</language>
     <item>
+      <title>Swift Letter 0.3.37</title>
+      <pubDate>Mon, 21 Dec 2026 10:54:54 +0200</pubDate>
+      <sparkle:version>37</sparkle:version>
+      <sparkle:shortVersionString>0.3.37</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Swift Letter 0.3.37 (build 37) for Mac. The iPhone app is 0.3.37 on TestFlight, for testers.</p><p>Install: open the DMG and drag Swift Letter onto Applications. Swift Letter 0.3.11 and later update themselves to this version on the Mac.</p><p>Requires a Mac with Apple silicon (M1 or later) and macOS 15 or later.</p><p>Signed with the Developer ID of AI LABS PC (V2897X8NBL). The app and the DMG are notarized by Apple, with the ticket stapled to both.</p><p>If a Mac has the iPhone version of Swift Letter (installed through TestFlight), delete it from Applications first, then install this DMG. Both use the same app identifier, so macOS opens the iPhone version instead. TestFlight no longer offers the iPhone app on Macs.</p><p>New on the Mac and the iPhone:</p><ul><li>Archiving or trashing mail in an account with no Archive or Trash folder now leaves it in place and says the change was not made.</li><li>Needs Reply no longer marks mail sent from newsletter or notification addresses.</li><li>The preview under a subject now leaves out a phone&#x27;s sign-off, such as Sent from my iPhone.</li><li>An answer written under or between quoted lines is now what the preview shows.</li></ul><p>New on the iPhone:</p><ul><li>The flag is now a star, in an open mail, in the lists, in the swipes and in the long press.</li><li>An unread conversation now stands out in the lists, with a bolder sender and subject and its time in the accent colour.</li><li>In the classic layout, a tap on a sender&#x27;s name now shows the From, To and Cc addresses and the full date.</li><li>More on an open conversation now holds the common commands, such as Reply All, Forward and Mark as Unread.</li><li>In the classic layout, a tap on a message&#x27;s picture now opens its sender&#x27;s page.</li><li>Move to Trash, Report Spam and Move from a long press now say they are done only once the change is saved.</li></ul><p>SHA-256 of SwiftLetter-0.3.37.dmg: ccec98b15804f65505e6374e4fd041f2826be75604e14a465e4d853b7b2f02a0</p><p>sha256: eae32ed3f1ee1626c06d0c9834e9036e1e49525e99c1497f3d4b9185ebc8b333 SwiftLetter-0.3.37.zip</p>]]></description>
+      <enclosure url="https://github.com/liberators-ai/swift-letter-releases/releases/download/v0.3.37/SwiftLetter-0.3.37.zip" length="30130039" type="application/octet-stream" sparkle:edSignature="QprVschWjgDMCnuKbzZtlyDIN9WWFMjZ13GFS4lsYdESpWZESTP9+2aNTlTkmxpCDJmfosVAjLSQUd4unQSuBA=="/>
+    </item>
+    <item>
       <title>Swift Letter 0.3.36</title>
       <pubDate>Sun, 20 Dec 2026 21:45:07 +0200</pubDate>
       <sparkle:version>36</sparkle:version>
