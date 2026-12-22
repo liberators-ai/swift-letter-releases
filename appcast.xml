@@ -6,6 +6,15 @@
     <description>Updates of Swift Letter for the Mac</description>
     <language>en</language>
     <item>
+      <title>Swift Letter 0.3.38</title>
+      <pubDate>Tue, 22 Dec 2026 15:22:14 +0200</pubDate>
+      <sparkle:version>38</sparkle:version>
+      <sparkle:shortVersionString>0.3.38</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Swift Letter 0.3.38 (build 38) for Mac. The iPhone app is 0.3.38 on TestFlight, for testers.</p><p>Install: open the DMG and drag Swift Letter onto Applications. Swift Letter 0.3.11 and later update themselves to this version on the Mac.</p><p>Requires a Mac with Apple silicon (M1 or later) and macOS 15 or later.</p><p>Signed with the Developer ID of AI LABS PC (V2897X8NBL). The app and the DMG are notarized by Apple, with the ticket stapled to both.</p><p>If a Mac has the iPhone version of Swift Letter (installed through TestFlight), delete it from Applications first, then install this DMG. Both use the same app identifier, so macOS opens the iPhone version instead. TestFlight no longer offers the iPhone app on Macs.</p><p>New on the Mac and the iPhone:</p><ul><li>Settings now lets you pick the app icon, Original or Envelope, which the Mac shows in the Dock while the app is open.</li><li>Mail marked Needs Reply now stays in the Inbox, even from a mailing list, and alerts you as other Inbox mail does.</li><li>The app now says when an Archive, Trash, Spam or Move cannot be made, instead of saying it is done.</li><li>The preview now shows an answer written under a long quote, and leaves out a mailing list&#x27;s footer.</li><li>Removing an account while sync with iCloud starts now keeps your other accounts, and nothing waiting under an old Apple Account goes to a new one.</li></ul><p>New on the iPhone:</p><ul><li>A line at the top of the Inbox, Updates and newsletters, now holds the newsletters, notifications and social mail kept out, and a tap opens them.</li><li>Coming back with new mail now keeps the open mail or the person&#x27;s page, and the bubble on Mailboxes adds up the news until you see it.</li><li>A tap on a new mail notification that brings the app forward now shows Mailboxes and closes what covers it, never a draft.</li><li>In a search or on a person&#x27;s page, a conversation outside the Inbox now says where it is, such as Archive or Trash.</li></ul><p>SHA-256 of SwiftLetter-0.3.38.dmg: 21e0a3f469e5882b28c0e0e2dc9eec18ded75cc37555b40f019f87863948a550</p><p>sha256: 74409165686292c655b7623593630b4bfc76739ff8fb8a3a3bb0ab631bbc9d53 SwiftLetter-0.3.38.zip</p>]]></description>
+      <enclosure url="https://github.com/liberators-ai/swift-letter-releases/releases/download/v0.3.38/SwiftLetter-0.3.38.zip" length="30412344" type="application/octet-stream" sparkle:edSignature="0LXnRl8olMq8T9TAP0bVv0Rxi91zBLcZQyRiGt2LGKJ8ECXBIED9ynNrACFYmpWrPWvcl1LxBg0eSS4h6aCuCQ=="/>
+    </item>
+    <item>
       <title>Swift Letter 0.3.37</title>
       <pubDate>Mon, 21 Dec 2026 10:54:54 +0200</pubDate>
       <sparkle:version>37</sparkle:version>
