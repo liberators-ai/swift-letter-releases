@@ -6,6 +6,15 @@
     <description>Updates of Swift Letter for the Mac</description>
     <language>en</language>
     <item>
+      <title>Swift Letter 0.3.39</title>
+      <pubDate>Wed, 23 Dec 2026 11:22:55 +0200</pubDate>
+      <sparkle:version>39</sparkle:version>
+      <sparkle:shortVersionString>0.3.39</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Swift Letter 0.3.39 (build 39) for Mac. The iPhone app is 0.3.39 on TestFlight, for testers.</p><p>Install: open the DMG and drag Swift Letter onto Applications. Swift Letter 0.3.11 and later update themselves to this version on the Mac.</p><p>Requires a Mac with Apple silicon (M1 or later) and macOS 15 or later.</p><p>Signed with the Developer ID of AI LABS PC (V2897X8NBL). The app and the DMG are notarized by Apple, with the ticket stapled to both.</p><p>If a Mac has the iPhone version of Swift Letter (installed through TestFlight), delete it from Applications first, then install this DMG. Both use the same app identifier, so macOS opens the iPhone version instead. TestFlight no longer offers the iPhone app on Macs.</p><p>New on the Mac and the iPhone:</p><ul><li>When the connection drops as you open a mail, the app now asks for it again, with no need to restart the app.</li><li>A formatted mail that sets no font now shows in the system&#x27;s font, like the rest of the app.</li></ul><p>New on the iPhone:</p><ul><li>A mail that did not load now loads by itself once the account connects again, or when you tap Try Again.</li><li>In a search or on a person&#x27;s page, Archive, Trash, Spam, Move, Read and the star now work on mail outside the Inbox too.</li><li>A full swipe left in the Inbox now archives a conversation instead of moving it to Trash, and a full swipe right marks it read or unread.</li><li>With Conversation in bubbles, newsletters, notifications and mail with a layout of its own now read as a page fitted to the screen&#x27;s width.</li><li>With Conversation in bubbles, other people&#x27;s messages now have their picture beside them and their name and the time inside, and a tap on the picture opens their page.</li><li>A thin line now separates the mail in the lists.</li><li>A rare case where the app closed by itself while a list or a conversation was on screen is now fixed.</li></ul><p>SHA-256 of SwiftLetter-0.3.39.dmg: 5d922537c49eb96cd938ca030e939eafaf0781ab2cfc4447fac68d46f9bab4aa</p><p>sha256: 7cf4f101c10b4acc7a0d56584e3b73484d64c6bef34ab0d370ddea06b93ee27c SwiftLetter-0.3.39.zip</p>]]></description>
+      <enclosure url="https://github.com/liberators-ai/swift-letter-releases/releases/download/v0.3.39/SwiftLetter-0.3.39.zip" length="30438314" type="application/octet-stream" sparkle:edSignature="hnMCI4S4jyUlJICaw53U94HyCyx7e8Oe9i6EVJF1F8C21IiUD5Kvy3eN0D8w08YEng9Jnup/+lsYsxhmbL/bDw=="/>
+    </item>
+    <item>
       <title>Swift Letter 0.3.38</title>
       <pubDate>Tue, 22 Dec 2026 15:22:14 +0200</pubDate>
       <sparkle:version>38</sparkle:version>
