@@ -6,6 +6,15 @@
     <description>Updates of Swift Letter for the Mac</description>
     <language>en</language>
     <item>
+      <title>Swift Letter 0.3.43</title>
+      <pubDate>Thu, 24 Dec 2026 13:31:44 +0200</pubDate>
+      <sparkle:version>43</sparkle:version>
+      <sparkle:shortVersionString>0.3.43</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Swift Letter 0.3.43 (build 43) for Mac. The iPhone app is 0.3.43 on TestFlight, for testers.</p><p>Install: open the DMG and drag Swift Letter onto Applications. Swift Letter 0.3.11 and later update themselves to this version on the Mac. If Swift Letter quits as soon as it opens, install this DMG by hand: your mail, drafts and accounts stay as they are.</p><p>Requires a Mac with Apple silicon (M1 or later) and macOS 15 or later.</p><p>Signed with the Developer ID of AI LABS PC (V2897X8NBL). The app and the DMG are notarized by Apple, with the ticket stapled to both.</p><p>If a Mac has the iPhone version of Swift Letter (installed through TestFlight), delete it from Applications first, then install this DMG. Both use the same app identifier, so macOS opens the iPhone version instead. TestFlight no longer offers the iPhone app on Macs.</p><p>New on the Mac:</p><ul><li>Swift Letter no longer quits after you send a mail whose text was already saved in Drafts, and if it kept quitting at start, it opens again.</li></ul><p>New on the iPhone:</p><ul><li>Sending a mail whose text was already saved in Drafts can no longer make Swift Letter close by itself.</li></ul><p>SHA-256 of SwiftLetter-0.3.43.dmg: d2a5fa45c540b8fabf40dabbfe1f160c47ec41d1e01507eaf98a88472e33c662</p><p>sha256: 170b56443c1192090be338f251b0cbba844da0c57f003f2284c45e1f33edba63 SwiftLetter-0.3.43.zip</p>]]></description>
+      <enclosure url="https://github.com/liberators-ai/swift-letter-releases/releases/download/v0.3.43/SwiftLetter-0.3.43.zip" length="30617255" type="application/octet-stream" sparkle:edSignature="ouZJJ5JSG39flwV92uWdGr0g4dcsDGZ4W59qdeju5GLivokRZktfVMM3lQPql+yTBb4VdY3gcHKCYVWp66jSBg=="/>
+    </item>
+    <item>
       <title>Swift Letter 0.3.42</title>
       <pubDate>Thu, 24 Dec 2026 10:47:55 +0200</pubDate>
       <sparkle:version>42</sparkle:version>
