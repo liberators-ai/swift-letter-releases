@@ -6,6 +6,15 @@
     <description>Updates of Swift Letter for the Mac</description>
     <language>en</language>
     <item>
+      <title>Swift Letter 0.3.45</title>
+      <pubDate>Fri, 25 Dec 2026 10:14:11 +0200</pubDate>
+      <sparkle:version>45</sparkle:version>
+      <sparkle:shortVersionString>0.3.45</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Swift Letter 0.3.45 (build 45) for Mac. The iPhone app is 0.3.45 on TestFlight, for testers.</p><p>Install: open the DMG and drag Swift Letter onto Applications. Swift Letter 0.3.11 and later update themselves to this version on the Mac. If Swift Letter quits as soon as it opens, install this DMG by hand: your mail, drafts and accounts stay as they are.</p><p>Requires a Mac with Apple silicon (M1 or later) and macOS 15 or later.</p><p>Signed with the Developer ID of AI LABS PC (V2897X8NBL). The app and the DMG are notarized by Apple, with the ticket stapled to both.</p><p>If a Mac has the iPhone version of Swift Letter (installed through TestFlight), delete it from Applications first, then install this DMG. Both use the same app identifier, so macOS opens the iPhone version instead. TestFlight no longer offers the iPhone app on Macs.</p><p>New on the Mac and the iPhone:</p><ul><li>A mail you sent with a file now shows the file in the conversation, also what you sent before with Swift Letter, though on mobile data what is older than 30 days waits for Wi-Fi.</li></ul><p>New on the iPhone:</p><ul><li>A conversation now opens with its newest message at the top and open, and the older ones under it.</li><li>In a long conversation, the messages in the middle that you have read now stand behind one button that says how many they are, such as 12 more…, and a tap shows them.</li><li>An older unread message in a conversation is now marked as read once you have seen it, not as soon as the conversation opens.</li><li>The card of an open message is now as tall as the message, so a short one no longer has empty space under it.</li></ul><p>SHA-256 of SwiftLetter-0.3.45.dmg: 2923302eb7f8986d6579d03db72b18dce3de0eed430a647999c759c8646f5676</p><p>sha256: 054ea2c4f1e7ea3255594a48e5078b71236dbdfa0be2f6d6d6b223fb40ba201a SwiftLetter-0.3.45.zip</p>]]></description>
+      <enclosure url="https://github.com/liberators-ai/swift-letter-releases/releases/download/v0.3.45/SwiftLetter-0.3.45.zip" length="30632196" type="application/octet-stream" sparkle:edSignature="9ukwURdeKj02HsX02h0ugBf3+KHegjPlYPBRYLEQgx8vQxfpQxpd41658xmizoL16L8FOnwaO9xpEEaC3QVlAg=="/>
+    </item>
+    <item>
       <title>Swift Letter 0.3.43</title>
       <pubDate>Thu, 24 Dec 2026 13:31:44 +0200</pubDate>
       <sparkle:version>43</sparkle:version>
